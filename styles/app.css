@@ -9,9 +9,38 @@
 .content {
     flex-grow: 0.7;
 }
-#listContainer{
+
+#listContainer {
     height: 300px;
     overflow: hidden;
     overflow-y: scroll;
     border: black 1px solid;
+}
+
+/* --- новое --- */
+#map {
+    width: 100%;
+    min-height: 550px;
+}
+
+#map svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.launch-item {
+    padding: 6px 10px;
+    border-bottom: 1px solid #eee;
+    transition: background-color 0.15s ease;
+}
+
+.launchpad-dot {
+    transition: r 0.2s ease, fill 0.2s ease, stroke-width 0.2s ease;
+    filter: drop-shadow(0 0 2px rgba(0, 0, 0, 0.5));
+}
+
+.launch-item:hover {
+    background-color: #f0f0f0;
+    cursor: pointer;
 }
